@@ -48,5 +48,4 @@ The author_feedback field is crucial for the refinement process. It should clear
 Feedback may address plot development, character arcs, thematic elements, or any specific area of the story.
 
 ## Usage Notes
-* Utilize this endpoint for iterative story development and to enhance narrative depth.
-* Clear and concise feedback leads to improved results in story refinement.
+* For an efficient response and minimal use of GPT-4 tokens, the output only contains the refined background story.
