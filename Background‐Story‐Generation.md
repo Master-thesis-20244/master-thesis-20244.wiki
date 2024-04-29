@@ -1,7 +1,7 @@
 # Generate Background Story Endpoint
 
 ## Overview
-The Generate Background Story endpoint is designed to receive various narrative elements and character profiles in order to create a detailed background story. The endpoint accepts a JSON payload containing specifics such as the story's genre, title, initial story outline, character profiles, and the maximum word count for the background story.
+The Generate Background Story endpoint is designed to generate a background story for the ideation phase of the text-based interactive fiction authoring process. The endpoint accepts a JSON payload containing specifics such as the story's genre, title, initial story outline, character profiles, and the maximum word count for the background story.
 
 ## Endpoint
 `POST /api/generate-background-story/`
