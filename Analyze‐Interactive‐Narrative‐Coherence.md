@@ -96,7 +96,7 @@ If **narrative_structure_details** or **coherence_analysis_output_structure** ar
       }
     }
   },
-  "narrative_structure_details": ""
+  "narrative_structure_details": "Every narrative must define a start node as the entry point. Each narrative point must be encapsulated in a node with a unique ID. Every node must include a narrative key with a descriptive text of the scenario. Nodes must provide decision points with option and result keys, except for ending nodes. Ending nodes should be marked with an end flag set to true and include an outcome key describing the narrative conclusion."
 }
 
 ```
