@@ -79,6 +79,5 @@ The request body should be structured as follows:
 To include multiple character profiles in the request, add additional objects to the character_profiles array (see Example Request). Each object must contain the name, traits, and background keys. There is no strict limit to the number of character profiles that can be included.
 
 ## Usage Notes
-* This endpoint is best used for initial narrative ideation phases.
-* Ensure character profiles are detailed to generate a rich narrative.
+* Ensure character profiles are detailed to generate a rich background story.
 * Ensure that the request body is properly formatted as JSON. Malformed JSON will result in a 400 Bad Request error.
