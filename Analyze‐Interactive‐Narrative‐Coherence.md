@@ -22,7 +22,7 @@ Submit the narrative content to be analyzed for coherence:
 ```
 ## Fields
 * interactive_narrative (JSON object, required): A structured JSON object containing the interactive narrative.
-* narrative_structure_details (string, optional): A description of the narrative rules and relationships between different elements in the interactive narrative. 
+* narrative_structure_details (string, optional): A description of the narrative rules and relationships between different elements in the interactive narrative. Providing this information as text enables the language model to better understand the interconnectedness of narrative components, utilizing its strength in processing text-based inputs. 
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
 
 If **narrative_structure_details** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
