@@ -1,7 +1,7 @@
 # Refine Background Story Endpoint
 
 ## Overview
-The Refine Background Story endpoint is designed to refine and update a background story by incorporating the author's feedback. It focuses on making changes primarily to the parts highlighted in the author's feedback, ensuring that the revised story aligns closely with the author's vision and requirements. 
+The Refine Background Story endpoint is designed to refine and update a background story by incorporating the narrative engineer's feedback. It focuses on making changes primarily to the parts highlighted in the narrative engineer's feedback, ensuring that the revised story aligns closely with the narrative engineer's vision and requirements. 
 
 ## Endpoint
 `POST /api/refine-background-story/`
