@@ -101,7 +101,7 @@ If **ontology_description** or **coherence_analysis_output_structure** are not p
 
 ```
 ## Response
-The API will return the updated narrative reflecting the author's feedback:
+The API will return the updated narrative reflecting the narrative engineer's feedback:
 
 * Success: A JSON object or string (depending on the coherence_analysis_output_structure) containing the coherence analysis.
 * Error: An error message with a status code indicating the nature of the problem.
