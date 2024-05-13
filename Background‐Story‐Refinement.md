@@ -16,19 +16,19 @@ The request body should be structured as follows:
 ```json
 {
   "background_story": "string",
-  "author_feedback": "string"
+  "narrative_engineer_feedback": "string"
 }
 ```
 ## Fields
 * background_story (string, required): The initial background story that needs refinement.
-* author_feedback (string, required): Specific feedback from the author suggesting desired changes or improvements to the story.
+* narrative_engineer_feedback (string, required): Specific feedback from the narrative engineer suggesting desired changes or improvements to the story.
 
 ## Example Request
 
 ```json
 {
   "background_story": "Title: The Missing Cookie Jar Background Story: In the quaint, fantasy town of Willow Creek, nestled within the whispering forests where magic lingers like morning mist, there lies a story that melds the everyday with the enchanted. It’s a tale not of grandioresque battles or towering castles, but of a cherished cookie jar, vanished from the warm kitchen of Mrs. Baker, a kind-hearted confectioner known for her spellbinding sweets. The heart of Willow Creek, where folk of all sorts mingle, is struck by the mystery, for Mrs. Baker's treats, and the jar from which they came, were a staple of shared delight. Detective Alex, a sleuth with a mind as sharp as an elven blade, is called upon to unravel this conundrum. Armed with intellect and innate curiosity, Detective Alex traverses quirky cobblestone alleyways, peering into the lives of townspeople like young Jack, the playful boy whose laughter rings in the park and who might know more than his innocent eyes let on. The time is yesteryear's tomorrow, a period unbound by age, where tradition waltzes with whimsy. Each conversation, every clue, could be a piece of the puzzle, leading the detective to the heart of the enigma. Magic may be afoot, secrets surely are, and through the loam-scented lanes, between the turn of a page in the old library and the flicker of a candle in the wind, lies the answer to where the missing cookie jar has gone. Everyone in Willow Creek holds breath and biscuit, awaiting the moment when the jar reappears and balance is restored to their fabled lives.",
-  "author_feedback": "The story captures Willow Creek's charm well. Could we introduce a mysterious character who adds depth to the investigation?"
+  "narrative_engineer_feedback": "The story captures Willow Creek's charm well. Could we introduce a mysterious character who adds depth to the investigation?"
 }
 ```
 
@@ -44,7 +44,7 @@ The request body should be structured as follows:
 ```
 
 ## Handling Feedback
-The author_feedback field is crucial for the refinement process. It should clearly communicate the modifications needed.
+The narrative_engineer_feedback field is crucial for the refinement process. It should clearly communicate the modifications needed.
 Feedback may address plot development, character arcs, thematic elements, or any specific area of the story.
 
 ## Usage Notes
