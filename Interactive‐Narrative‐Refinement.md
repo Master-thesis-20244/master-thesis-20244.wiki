@@ -10,16 +10,16 @@ The Refine Interactive Narrative endpoint is specifically designed to refine an 
 Content-Type: application/json
 
 ## Request Body
-The request body should include the current narrative along with the author's feedback:
+The request body should include the current narrative along with the narrative engineer's feedback:
 ```json
 {
   "interactive_narrative": "JSON object",
-  "author_feedback": "string"
+  "narrative_engineer_feedback": "string"
 }
 ```
 ## Fields
 * interactive_narrative (JSON object, required): The interactive narrative content that needs to be refined.
-* author_feedback (string, required): Detailed feedback from the author describing the desired changes or enhancements to the interactive narrative.
+* narrative_engineer_feedback (string, required): Detailed feedback from the narrative engineer describing the desired changes or enhancements to the interactive narrative.
 
 ## Example Request
 ```json
@@ -89,11 +89,11 @@ The request body should include the current narrative along with the author's fe
     }
   }
 },
-  "author_feedback": "Add a brief character background for the protagonist to establish a personal connection with the player and enhance the sense of immersion."
+  "narrative_engineer_feedback": "Add a brief character background for the protagonist to establish a personal connection with the player and enhance the sense of immersion."
 }
 ```
 ## Response
-The API will return the updated narrative reflecting the author's feedback:
+The API will return the updated narrative reflecting the narrative engineer's feedback:
 
 * Success: A JSON object or string (depending on the input format) containing the updated narrative.
 * Error: An error message with a status code indicating the nature of the problem.
@@ -168,4 +168,4 @@ The API will return the updated narrative reflecting the author's feedback:
 ```
 ## Handling Errors
 * Ensure that the narrative and feedback are correctly formatted and all required fields are included in the request body.
-* If the feedback is too vague or general, the resulting updates may not meet the author's expectations, so be as detailed as possible.
+* If the feedback is too vague or general, the resulting updates may not meet the narrative engineer's expectations, so be as detailed as possible.
