@@ -1,7 +1,7 @@
 # Refine Interactive Narrative Endpoint
 
 ## Overview
-The Refine Interactive Narrative endpoint is specifically designed to refine an existing interactive narrative based on the author's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
+The Refine Interactive Narrative endpoint is specifically designed to refine an existing interactive narrative based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
 
 ## Endpoint
 `POST /api/refine-interactive-narrative/`
