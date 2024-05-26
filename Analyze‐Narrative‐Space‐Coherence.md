@@ -1,7 +1,7 @@
 # Analyze Narrative Space Coherence Endpoint
 
 ## Overview
-The Analyze Narrative Space Coherence endpoint evaluates the coherence and logical flow of n narrative space. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of a narrative space. 
+The Analyze Narrative Space Coherence endpoint evaluates the coherence and logical flow of a narrative space. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of a narrative space. 
 
 ## Endpoint
 `POST /api/analyze_narrative_coherence/`
