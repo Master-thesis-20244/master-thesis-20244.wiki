@@ -1,7 +1,7 @@
-# Analyze Interactive Narrative Coherence Endpoint
+# Analyze Narrative Space Coherence Endpoint
 
 ## Overview
-The Analyze Interactive Narrative Coherence endpoint evaluates the coherence and logical flow of an interactive narrative. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of an interactive narrative. 
+The Analyze Narrative Space Coherence endpoint evaluates the coherence and logical flow of an narrative space. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of an narrative space. 
 
 ## Endpoint
 `POST /api/analyze_narrative_coherence/`
@@ -21,8 +21,8 @@ Submit the narrative content to be analyzed for coherence:
 }
 ```
 ## Fields
-* interactive_narrative (JSON object, required): A structured JSON object containing the interactive narrative.
-* ontology_description (string, optional): A description of the narrative rules and relationships between different elements in the interactive narrative. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
+* interactive_narrative (JSON object, required): A structured JSON object containing the narrative space.
+* ontology_description (string, optional): A description of the narrative rules and relationships between different elements in the narrative space. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
 
 If **ontology_description** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
@@ -143,4 +143,4 @@ The API will return the updated narrative reflecting the narrative engineer's fe
 The results from the coherence analysis can be used to refine and improve the narrative structure. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
 
 ## Applying Suggestions to the Narrative
-You can apply the suggested improvements directly to your interactive narrative, by using [refine-interactive-narrative](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
+You can apply the suggested improvements directly to your narrative space, by using [refine-interactive-narrative](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
