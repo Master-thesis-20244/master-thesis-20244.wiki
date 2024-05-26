@@ -16,16 +16,16 @@ Submit the narrative content to be analyzed for coherence:
 ```json
 {
   "interactive_narrative": "JSON object",
-  "ontology_description": "string",
+  "narrative_space_structure_description": "string",
   "coherence_analysis_output_structure": "JSON"
 }
 ```
 ## Fields
 * interactive_narrative (JSON object, required): A structured JSON object containing the narrative space.
-* ontology_description (string, optional): A description of the narrative rules and relationships between different elements in the narrative space. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
+* narrative_space_structure_description (string, optional): A description of the narrative rules and relationships between different elements in the narrative space. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
 
-If **ontology_description** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
+If **narrative_space_structure_description** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
 
 
 ## Example Request
@@ -96,7 +96,7 @@ If **ontology_description** or **coherence_analysis_output_structure** are not p
       }
     }
   },
-  "ontology_description": "Every narrative must define a start node as the entry point. Each narrative point must be encapsulated in a node with a unique ID. Every node must include a narrative key with a descriptive text of the scenario. Nodes must provide decision points with option and result keys, except for ending nodes. Ending nodes should be marked with an end flag set to true and include an outcome key describing the narrative conclusion."
+  "narrative_space_structure_description": "Every narrative must define a start node as the entry point. Each narrative point must be encapsulated in a node with a unique ID. Every node must include a narrative key with a descriptive text of the scenario. Nodes must provide decision points with option and result keys, except for ending nodes. Ending nodes should be marked with an end flag set to true and include an outcome key describing the narrative conclusion."
 }
 
 ```
