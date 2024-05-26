@@ -1,4 +1,4 @@
-# Refine Interactive Narrative Endpoint
+# Refine Narrative Space Endpoint
 
 ## Overview
 The Refine Interactive Narrative endpoint is specifically designed to refine an existing interactive narrative based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
