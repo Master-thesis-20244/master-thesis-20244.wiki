@@ -140,7 +140,7 @@ The API will return the updated narrative reflecting the narrative engineer's fe
 
 ```
 ## Utilizing Analysis Results
-The results from the coherence analysis can be used to refine and improve the narrative. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
+The results from the coherence analysis can be used to refine and improve the narrative space. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
 
 ## Applying Suggestions to the Narrative
-You can apply the suggested improvements directly to your narrative space, by using [refine-interactive-narrative](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
+You can apply the suggested improvements directly to your narrative space, by using [refine-narrative-space](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
