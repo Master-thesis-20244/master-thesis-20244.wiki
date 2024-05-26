@@ -15,13 +15,13 @@ Submit the narrative content to be analyzed for coherence:
 
 ```json
 {
-  "interactive_narrative": "JSON object",
+  "narrative_space": "JSON object",
   "narrative_space_structure_description": "string",
   "coherence_analysis_output_structure": "JSON"
 }
 ```
 ## Fields
-* interactive_narrative (JSON object, required): A structured JSON object containing the narrative space.
+* narrative_space (JSON object, required): A structured JSON object containing the narrative space.
 * narrative_space_structure_description (string, optional): A description of the narrative rules and relationships between different elements in the narrative space. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
 
@@ -31,7 +31,7 @@ If **narrative_space_structure_description** or **coherence_analysis_output_stru
 ## Example Request
 ```json
 {
-  "interactive_narrative": {
+  "narrative_space": {
     "title": "The Mysterious Book",
     "start": "startNode",
     "nodes": {
