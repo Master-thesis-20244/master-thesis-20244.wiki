@@ -93,7 +93,7 @@ The request body should include the current narrative along with the narrative e
 }
 ```
 ## Response
-The API will return the updated narrative reflecting the narrative engineer's feedback:
+The API will return the updated narrative space reflecting the narrative engineer's feedback:
 
 * Success: A JSON object or string (depending on the input format) containing the updated narrative.
 * Error: An error message with a status code indicating the nature of the problem.
@@ -167,5 +167,5 @@ The API will return the updated narrative reflecting the narrative engineer's fe
 }
 ```
 ## Handling Errors
-* Ensure that the narrative and feedback are correctly formatted and all required fields are included in the request body.
+* Ensure that the narrative space and feedback are correctly formatted and all required fields are included in the request body.
 * If the feedback is too vague or general, the resulting updates may not meet the narrative engineer's expectations, so be as detailed as possible.
