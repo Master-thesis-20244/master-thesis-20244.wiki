@@ -1,10 +1,10 @@
 # Refine Narrative Space Endpoint
 
 ## Overview
-The Refine Interactive Narrative endpoint is specifically designed to refine an existing interactive narrative based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
+The Refine Narrative Space endpoint is specifically designed to refine an existing narrative space based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
 
 ## Endpoint
-`POST /api/refine-interactive-narrative/`
+`POST /api/refine-narrative-space/`
 
 ## Headers
 Content-Type: application/json
@@ -13,18 +13,18 @@ Content-Type: application/json
 The request body should include the current narrative along with the narrative engineer's feedback:
 ```json
 {
-  "interactive_narrative": "JSON object",
+  "narrative_space": "JSON object",
   "narrative_engineer_feedback": "string"
 }
 ```
 ## Fields
-* interactive_narrative (JSON object, required): The interactive narrative content that needs to be refined.
-* narrative_engineer_feedback (string, required): Detailed feedback from the narrative engineer describing the desired changes or enhancements to the interactive narrative.
+* narrative_space (JSON object, required): The narrative space content that needs to be refined.
+* narrative_engineer_feedback (string, required): Detailed feedback from the narrative engineer describing the desired changes or enhancements to the narrative space.
 
 ## Example Request
 ```json
 {
-  "interactive_narrative": {
+  "narrative_space": {
   "title": "The Mysterious Book",
   "start": "startNode",
   "nodes": {
