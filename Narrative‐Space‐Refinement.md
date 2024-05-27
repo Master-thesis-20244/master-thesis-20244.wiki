@@ -10,7 +10,7 @@ The Refine Narrative Space endpoint is specifically designed to refine an existi
 Content-Type: application/json
 
 ## Request Body
-The request body should include the current narrative along with the narrative engineer's feedback:
+The request body should include the narrative space along with the narrative engineer's feedback:
 ```json
 {
   "narrative_space": "JSON object",
