@@ -1,7 +1,7 @@
-# Refine Narrative Space Endpoint
+# Refine Protostory Endpoint
 
 ## Overview
-The Refine Narrative Space endpoint is specifically designed to refine an existing narrative space based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
+The Refine Protostory endpoint is specifically designed to refine an existing protostory based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the narrative are left intact.
 
 ## Endpoint
 `POST /api/refine-narrative-space/`
@@ -10,21 +10,21 @@ The Refine Narrative Space endpoint is specifically designed to refine an existi
 Content-Type: application/json
 
 ## Request Body
-The request body should include the narrative space along with the narrative engineer's feedback:
+The request body should include the protostory along with the narrative engineer's feedback:
 ```json
 {
-  "narrative_space": "JSON object",
+  "protostory": "JSON object",
   "narrative_engineer_feedback": "string"
 }
 ```
 ## Fields
-* narrative_space (JSON object, required): The narrative space content that needs to be refined.
-* narrative_engineer_feedback (string, required): Detailed feedback from the narrative engineer describing the desired changes or enhancements to the narrative space.
+* protostory (JSON object, required): The protostory content that needs to be refined.
+* narrative_engineer_feedback (string, required): Detailed feedback from the narrative engineer describing the desired changes or enhancements to the protostory.
 
 ## Example Request
 ```json
 {
-  "narrative_space": {
+  "protostory": {
   "title": "The Mysterious Book",
   "start": "startNode",
   "nodes": {
@@ -93,7 +93,7 @@ The request body should include the narrative space along with the narrative eng
 }
 ```
 ## Response
-The API will return the updated narrative space reflecting the narrative engineer's feedback:
+The API will return the updated protostory reflecting the narrative engineer's feedback:
 
 * Success: A JSON object or string (depending on the input format) containing the updated narrative.
 * Error: An error message with a status code indicating the nature of the problem.
@@ -167,5 +167,5 @@ The API will return the updated narrative space reflecting the narrative enginee
 }
 ```
 ## Handling Errors
-* Ensure that the narrative space and feedback are correctly formatted and all required fields are included in the request body.
+* Ensure that the protostory and feedback are correctly formatted and all required fields are included in the request body.
 * If the feedback is too vague or general, the resulting updates may not meet the narrative engineer's expectations, so be as detailed as possible.
