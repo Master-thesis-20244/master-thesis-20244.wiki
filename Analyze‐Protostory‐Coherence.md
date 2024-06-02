@@ -98,7 +98,7 @@ If **coherence_analysis_output_structure** is not provided through the API, the 
 
 ```
 ## Response
-The API will return the updated narrative reflecting the narrative engineer's feedback:
+The API will return the analysis report based on the output strcuture:
 
 * Success: A JSON object or string (depending on the coherence_analysis_output_structure) containing the coherence analysis.
 * Error: An error message with a status code indicating the nature of the problem.
@@ -139,5 +139,5 @@ The API will return the updated narrative reflecting the narrative engineer's fe
 ## Utilizing Analysis Results
 The results from the coherence analysis can be used to refine and improve the protostory. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
 
-## Applying Suggestions to the Narrative
-You can apply the suggested improvements directly to your protostory, by using [refine-narrative-space](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
+## Applying Suggestions to the protostory
+You can apply the suggested improvements directly to your protostory, by using [refine-narrative-space](AIFictioneer/wiki/refine-protostory) API endpoint.
