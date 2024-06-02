@@ -21,7 +21,7 @@ Submit the narrative content to be analyzed for coherence:
 ```
 ## Fields
 * protostory (JSON object, required): A structured JSON object containing the protostory.
-* coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
+* coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis report. 
 
 If **coherence_analysis_output_structure** is not provided through the API, the system will use its own stored output structure for this component.
 
@@ -93,7 +93,7 @@ If **coherence_analysis_output_structure** is not provided through the API, the 
         "outcome": "Life goes on as normal, but sometimes you wonder about the book."
       }
     }
-  },
+  }
 }
 
 ```
