@@ -1,7 +1,7 @@
-# Analyze Narrative Space Coherence Endpoint
+# Analyze Protostory Coherence Endpoint
 
 ## Overview
-The Analyze Narrative Space Coherence endpoint evaluates the coherence and logical flow of a narrative space. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of a narrative space. 
+The Analyze Protostory Coherence endpoint evaluates the coherence and logical flow of a protostory. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of a protostory. 
 
 ## Endpoint
 `POST /api/analyze_narrative_coherence/`
@@ -15,23 +15,23 @@ Submit the narrative content to be analyzed for coherence:
 
 ```json
 {
-  "narrative_space": "JSON object",
-  "narrative_space_structure_description": "string",
+  "protostory": "JSON object",
+  "protostory_structure_description": "string",
   "coherence_analysis_output_structure": "JSON"
 }
 ```
 ## Fields
-* narrative_space (JSON object, required): A structured JSON object containing the narrative space.
-* narrative_space_structure_description (string, optional): A description of the narrative rules and relationships between different elements in the narrative space. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
+* protostory (JSON object, required): A structured JSON object containing the protostory.
+* protostory_structure_description (string, optional): A description of the narrative rules and relationships between different elements in the protostory. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
 
-If **narrative_space_structure_description** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
+If **protostory_structure_description** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
 
 
 ## Example Request
 ```json
 {
-  "narrative_space": {
+  "protostory": {
     "title": "The Mysterious Book",
     "start": "startNode",
     "nodes": {
@@ -96,7 +96,7 @@ If **narrative_space_structure_description** or **coherence_analysis_output_stru
       }
     }
   },
-  "narrative_space_structure_description": "Every narrative must define a start node as the entry point. Each narrative point must be encapsulated in a node with a unique ID. Every node must include a narrative key with a descriptive text of the scenario. Nodes must provide decision points with option and result keys, except for ending nodes. Ending nodes should be marked with an end flag set to true and include an outcome key describing the narrative conclusion."
+  "protostory_structure_description": "Every narrative must define a start node as the entry point. Each narrative point must be encapsulated in a node with a unique ID. Every node must include a narrative key with a descriptive text of the scenario. Nodes must provide decision points with option and result keys, except for ending nodes. Ending nodes should be marked with an end flag set to true and include an outcome key describing the narrative conclusion."
 }
 
 ```
@@ -140,7 +140,7 @@ The API will return the updated narrative reflecting the narrative engineer's fe
 
 ```
 ## Utilizing Analysis Results
-The results from the coherence analysis can be used to refine and improve the narrative space. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
+The results from the coherence analysis can be used to refine and improve the protostory. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
 
 ## Applying Suggestions to the Narrative
-You can apply the suggested improvements directly to your narrative space, by using [refine-narrative-space](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
+You can apply the suggested improvements directly to your protostory, by using [refine-narrative-space](AIFictioneer/wiki/refine-interactive-narrative) API endpoint.
