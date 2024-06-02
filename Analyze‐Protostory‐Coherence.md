@@ -1,7 +1,7 @@
 # Analyze Protostory Coherence Endpoint
 
 ## Overview
-The Analyze Protostory Coherence endpoint evaluates the coherence and logical flow of a protostory. It analyzes the narrative's content to identify inconsistencies and gaps in the plot, character development, and other elements of a protostory. 
+The Analyze Protostory Coherence endpoint evaluates the coherence and logical flow of a protostory. It analyzes the potential narratives within the protostory to identify inconsistencies and gaps in the events, characters, and other elements. 
 
 ## Endpoint
 `POST /api/analyze_narrative_coherence/`
@@ -16,16 +16,14 @@ Submit the narrative content to be analyzed for coherence:
 ```json
 {
   "protostory": "JSON object",
-  "protostory_structure_description": "string",
   "coherence_analysis_output_structure": "JSON"
 }
 ```
 ## Fields
 * protostory (JSON object, required): A structured JSON object containing the protostory.
-* protostory_structure_description (string, optional): A description of the narrative rules and relationships between different elements in the protostory. By providing these details in text form, the language model can more effectively grasp how different parts of the narrative connect, making the most of its ability to process text.
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis. 
 
-If **protostory_structure_description** or **coherence_analysis_output_structure** are not provided through the API, the system will use its own stored structures for these components.
+If **coherence_analysis_output_structure** is not provided through the API, the system will use its own stored output structure for this component.
 
 
 ## Example Request
@@ -96,7 +94,6 @@ If **protostory_structure_description** or **coherence_analysis_output_structure
       }
     }
   },
-  "protostory_structure_description": "Every narrative must define a start node as the entry point. Each narrative point must be encapsulated in a node with a unique ID. Every node must include a narrative key with a descriptive text of the scenario. Nodes must provide decision points with option and result keys, except for ending nodes. Ending nodes should be marked with an end flag set to true and include an outcome key describing the narrative conclusion."
 }
 
 ```
