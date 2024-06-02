@@ -140,4 +140,4 @@ The API will return the analysis report based on the output strcuture:
 The results from the coherence analysis can be used to refine and improve the protostory. Each suggestion provided by the analysis aims to enhance different aspects of your narrative, from filling in plot gaps to deepening character development.
 
 ## Applying Suggestions to the protostory
-You can apply the suggested improvements directly to your protostory, by using [protostory-refinement](AIFictioneer/wiki/protostory-refinement) API endpoint.
+You can apply the suggested improvements directly to your protostory, by using [protostory-refinement](AIFictioneer/wiki/Protostory‐Refinement) API endpoint.
