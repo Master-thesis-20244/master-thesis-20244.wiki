@@ -95,7 +95,7 @@ The request body should include the protostory along with the narrative engineer
 ## Response
 The API will return the updated protostory reflecting the narrative engineer's feedback:
 
-* Success: A JSON object or string (depending on the input format) containing the updated narrative.
+* Success: A JSON object or string (depending on the input format) containing the updated protostory.
 * Error: An error message with a status code indicating the nature of the problem.
 
 ## Example Response
