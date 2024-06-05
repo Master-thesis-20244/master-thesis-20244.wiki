@@ -16,7 +16,7 @@ Submit the required and optional parameters to generate the protostory. You can 
 {
   "background_story": "string",
   "protostory_template": "JSON",
-  "author_input_narrative": "string",
+  "narrative_engineer_input": "string",
   "number_of_events": "integer",
   "number_of_endings": "integer",
   "number_of_characters": "integer",
@@ -29,7 +29,7 @@ Submit the required and optional parameters to generate the protostory. You can 
 ## Fields
 * background_story (string, required): The foundational story content to be expanded upon.
 * protostory_template (JSON, optional): A structured JSON object that defines the output structure to guide the narrative generation process. This configuration dictates how the generated narrative is organized, including the sequence of events, character development, and plot progression, ensuring that the narrative aligns with specific storytelling frameworks or requirements.
-* author_input_narrative (string, optional): Additional narrative elements or direction provided by the author.
+* narrative_engineer_input (string, optional): Additional narrative elements or direction provided by the author.
 * number_of_events (integer, optional): The desired count of distinct plot lines to be developed within the narrative.
 * number_of_endings (integer, optional): The number of different endings to be crafted for the interactive narrative.
 * number_of_characters (integer, optional): The total number of characters to be included in the narrative.
