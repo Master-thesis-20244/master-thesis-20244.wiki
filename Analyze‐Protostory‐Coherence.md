@@ -11,7 +11,7 @@ Content-Type: application/json
 
 ## Request Body
 
-Submit the narrative content to be analyzed for coherence:
+Submit the narrative content to be analyzed for coherence. The request body should contain the protostory JSON object, either explicitly as a field named protostory or directly as the entire request body. Optionally, you can include a coherence_analysis_output_structure JSON object to define the output structure of the coherence analysis report.
 
 ```json
 {
@@ -20,7 +20,7 @@ Submit the narrative content to be analyzed for coherence:
 }
 ```
 ## Fields
-* protostory (JSON object, required): A structured JSON object containing the protostory.
+* protostory (JSON object, optional): A structured JSON object containing the protostory. If not provided explicitly, the entire request body is assumed to be the protostory.
 * coherence_analysis_output_structure (JSON object, optional): An optional JSON object that defines the output structure of the coherence analysis report. 
 
 If **coherence_analysis_output_structure** is not provided through the API, the system will use its own stored output structure for this component.
