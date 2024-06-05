@@ -4,7 +4,7 @@
 The Analyze Protostory Coherence endpoint evaluates the coherence and logical flow of a protostory. It analyzes the potential narratives within the protostory to identify inconsistencies and gaps in the events, characters, and other elements. 
 
 ## Endpoint
-`POST /api/analyze_narrative_coherence/`
+`POST /api/analyze_protostory_coherence/`
 
 ## Headers
 Content-Type: application/json
